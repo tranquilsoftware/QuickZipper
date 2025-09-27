@@ -1,0 +1,9 @@
+# QuickZipper - No external dependencies required
+# Uses only Python standard library modules:
+# - zipfile (built-in)
+# - pathlib (built-in) 
+# - logging (built-in)
+# - argparse (built-in)
+# - datetime (built-in)
+
+# Minimum Python version: 3.6+
